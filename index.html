@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cây Phát Tài</title>
+  <meta name="description" content="Không gian trưng bày Cây Phát Tài với hình ảnh và âm thanh tự động phát." />
+  <link rel="preload" as="image" href="./C%C3%A2y%20Ph%C3%A1t%20T%C3%A0i.png" />
+  <link rel="preload" as="audio" href="./AUDIO%20C%C3%82Y%20PH%C3%81T%20T%C3%80I.MP3" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="scene scene-left"></div>
+  <div class="scene scene-right"></div>
+
+  <main class="page-shell">
+    <section class="hero-card">
+      <div class="hero-copy">
+        <span class="eyebrow">Phong Thuy Sinh Dong</span>
+        <h1>Cay Phat Tai</h1>
+        <p>
+          Khong gian hien thi duoc thiet ke de ton vinh hinh anh cay, mang cam giac tuoi mat,
+          cao cap va nhe nhang khi nguoi dung quet QR.
+        </p>
+        <div class="status-pill" id="audio-status">Dang khoi dong am thanh...</div>
+      </div>
+
+      <div class="art-frame">
+        <div class="tree-mark" aria-hidden="true">
+          <span class="canopy canopy-a"></span>
+          <span class="canopy canopy-b"></span>
+          <span class="canopy canopy-c"></span>
+          <span class="trunk"></span>
+        </div>
+
+        <div class="image-glow"></div>
+        <img
+          class="tree-image"
+          src="./C%C3%A2y%20Ph%C3%A1t%20T%C3%A0i.png"
+          alt="Cay Phat Tai"
+        />
+      </div>
+    </section>
+  </main>
+
+  <audio id="background-audio" autoplay playsinline preload="auto">
+    <source src="./AUDIO%20C%C3%82Y%20PH%C3%81T%20T%C3%80I.MP3" type="audio/mpeg" />
+  </audio>
+
+  <script src="./script.js"></script>
+</body>
+</html>
